@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OpenHRM Test runner" verbose="4"
+       thread-count="3" parallel="tests">
+
+    <test name="Login Page Test">
+        <parameter name="browser" value="chrome" />
+        <classes>
+            <class name="com.qa.openhrm.test.LoginPageTest" />
+        </classes>
+    </test>
+
+
+
+
+    <test name="Result Page test">
+        <parameter name="browser" value="chrome" />
+
+        <classes>
+            <class name="com.qa.openhrm.test.ResultsPageTest" />
+        </classes>
+    </test>
+
+
+
+
+
+
+
+</suite>
